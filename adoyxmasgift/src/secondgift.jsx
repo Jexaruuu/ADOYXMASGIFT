@@ -301,12 +301,12 @@ export default function SecondGift({
           </div>
         </div>
         <div className="popup-body">
-          <div className="popup-text">Golden Star Pendant</div>
+          <div className="popup-text">Blue Heart Necklace</div>
           
           <div className="bottom-content-wrapper">
             <div className="gift-content-row">
               <img
-                src="/goldenstar.png"
+                src="/bluenecklace.jpg"
                 alt="Gift"
                 className="gift-image"
               />
