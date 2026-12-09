@@ -153,14 +153,14 @@ export default function FirstGift({
         .popup-btn-control:active { background: #bbdefb; }
         
         .popup-body {
-          padding: 36px;
-          display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+          padding: 24px;
+          display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
           text-align: center;
           background-image: 
             linear-gradient(to right, rgba(100, 181, 246, 0.15) 1px, transparent 1px),
             linear-gradient(to bottom, rgba(100, 181, 246, 0.15) 1px, transparent 1px);
           background-size: 16px 16px;
-          min-height: 420px;
+          min-height: 380px;
         }
 
         .popup-text { 
@@ -176,7 +176,7 @@ export default function FirstGift({
           display: flex;
           flex-direction: column;
           align-items: center;
-          margin-top: auto;
+          margin-top: 30px;
         }
 
         .gift-content-row {
@@ -186,12 +186,12 @@ export default function FirstGift({
           justify-content: center;
           gap: 32px;
           width: 100%;
-          margin-bottom: 32px;
+          margin-bottom: 24px;
         }
 
         .gift-image {
-          width: 220px;
-          height: 220px;
+          width: 320px;
+          height: 320px;
           object-fit: contain;
           animation: giftPop 0.4s ease-out;
           flex-shrink: 0;
@@ -230,12 +230,15 @@ export default function FirstGift({
             gap: 20px;
           }
           .gift-image {
-            width: 180px;
-            height: 180px;
+            width: 260px;
+            height: 260px;
           }
           .story-text {
             text-align: center;
             font-size: 12px;
+          }
+          .bottom-content-wrapper {
+            margin-top: 20px;
           }
         }
       `}</style>
